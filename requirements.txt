@@ -1,0 +1,8 @@
+# Core dependencies. Enough for CPU emulation (NumPy) - this is what Streamlit Community Cloud installs.
+# PyTorch is intentionally NOT listed: the agent falls back to a NumPy float64 reference without it.
+# For GPU runs (Colab / Linux / WSL) use requirements-gpu.txt.
+streamlit>=1.50
+numpy>=1.26
+pandas>=2.0
+plotly>=5.20
+scipy>=1.11

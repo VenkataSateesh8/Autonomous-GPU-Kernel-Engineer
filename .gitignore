@@ -1,0 +1,27 @@
+# --- Virtual environments (never commit these) ---
+.venv/
+venv/
+env/
+
+# --- Python caches / build output ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# --- Secrets (API keys) ---
+.env
+.env.*
+.streamlit/secrets.toml
+
+# --- Files the app generates at run time (data/recorded_t4_history.json stays tracked) ---
+data/runs/
+data/registry.json
+
+# --- Stray archives and OS/editor files ---
+*.zip
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
