@@ -1,16 +1,10 @@
-# GPU extras, used on Google Colab (Tesla T4) or any Linux/WSL machine with an NVIDIA GPU.
-#   pip install -r requirements-gpu.txt
+# GPU extras (Colab / Linux / WSL with an NVIDIA GPU).
 -r requirements.txt
 
-# PyTorch with CUDA is the trusted reference and the Triton launcher.
-#   * Google Colab already ships it: do NOT reinstall torch there.
-#   * Own Linux/WSL machine: install torch first from https://pytorch.org/get-started/locally/
-# Triton normally comes bundled with CUDA builds of torch on Linux. Check with:  python -c "import triton"
-# Only if that import fails, uncomment the next line:
-# triton
-
-# CUDA C kernels compiled with NVRTC (use cupy-cuda11x for CUDA 11):
-cupy-cuda12x
-
-# Only needed for the "Anthropic Claude" provider (Groq and OpenAI-compatible providers need no extra package):
+# PyTorch (CUDA) and Triton: preinstalled on Colab. Do not reinstall them.
+# CuPy (for the CUDA C backend): exactly ONE package, matching the CUDA version in nvidia-smi.
+#   CUDA 13: cupy-cuda13x    CUDA 12: cupy-cuda12x    CUDA 11: cupy-cuda11x
+#   Colab usually has it already. Check:  pip list | grep -i cupy   (install only if missing)
+# Never install two CuPy packages together.
+# Optional, only for the "Anthropic Claude" provider:
 # anthropic

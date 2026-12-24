@@ -10,6 +10,7 @@ def test_select_operation_run_agent_and_see_best(tmp_path, monkeypatch):
     at = AppTest.from_file(APP, default_timeout=240).run()
     assert not at.exception, [e.value for e in at.exception]
 
+    at.radio(key="backend").set_value("cpu").run()  # the app defaults to a GPU backend when one is detected
     at.selectbox(key="op").select("relu").run()
     at.number_input(key="n_kernels").set_value(4).run()
     at.number_input(key="size_relu_cpu").set_value(200000).run()

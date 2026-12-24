@@ -1,12 +1,12 @@
 # Autonomous GPU Kernel Engineer
 
-![tests](https://github.com/VenkataSateesh8/Autonomous-GPU-Kernel/actions/workflows/tests.yml/badge.svg)
+![tests](https://github.com/VenkataSateesh8/A-GPU-Kernel-Engineer/actions/workflows/tests.yml/badge.svg)
 ![python](https://img.shields.io/badge/python-3.11%2B-blue)
 ![license](https://img.shields.io/badge/license-MIT-green)
 
 An AI agent that does a GPU kernel engineer's job: it **generates** kernels (with an LLM or an offline strategy library), **compiles and runs** them, **verifies correctness** against a PyTorch reference, **benchmarks** them, and **keeps only a kernel that is correct and at least 1% faster** than the current best. An interactive Streamlit dashboard shows every step.
 
-**Live CPU demo:** <https://autonomous-gpu-kernel-jlj7duwpxhc4uupfsan7f3.streamlit.app> (CPU emulation only; no GPU on Streamlit Cloud)
+**Live CPU demo:** <https://autonomous-gpu-kernel-jlj7duwpxhc4uupfsan7f3.streamlit.app/> (CPU emulation only; no GPU on Streamlit Cloud)
 **GPU runs:** Google Colab, Tesla T4: see [docs/COLAB_SETUP.md](docs/COLAB_SETUP.md)
 
 <!-- Uncomment after adding the images to docs/images/ (see "Screenshots" in the review notes)
@@ -44,8 +44,8 @@ The LLM is shown the current best code, its runtime and achieved GB/s or GFLOP/s
 
 ## Quick start (CPU, any OS)
 ```bash
-git clone https://github.com/VenkataSateesh8/Autonomous-GPU-Kernel.git
-cd Autonomous-GPU-Kernel
+git clone https://github.com/VenkataSateesh8/A-GPU-Kernel-Engineer.git
+cd A-GPU-Kernel-Engineer
 python -m venv .venv
 # Windows PowerShell: .\.venv\Scripts\Activate.ps1      macOS/Linux: source .venv/bin/activate
 pip install -r requirements.txt
@@ -67,7 +67,7 @@ python -m pytest -q
 ```
 * On a CPU-only install (no PyTorch): 18 tests pass and the PyTorch/Triton test module is skipped.
 * With PyTorch and Triton installed: all 34 tests run, including a check that every Triton template gives correct results in Triton's CPU interpreter.
-* `python tools/check_triton_templates.py --compile --interpret` and `python tools/check_cuda_templates.py` check the kernel templates without needing a GPU.
+* `python tools/check_triton_templates.py --compile --interpret` checks every Triton template without needing a GPU.
 
 ## Repository layout
 ```
