@@ -5,8 +5,8 @@
 ![license](https://img.shields.io/badge/license-MIT-green)
 
 An AI agent that does a GPU kernel engineer's job: it **generates** kernels (with an LLM or an offline strategy library), **compiles and runs** them, **verifies correctness** against a PyTorch reference, **benchmarks** them, and **keeps only a kernel that is correct and at least 1% faster** than the current best. An interactive Streamlit dashboard shows every step.
-
-**Live CPU demo:** <https://autonomous-gpu-kernel-jlj7duwpxhc4uupfsan7f3.streamlit.app/> (CPU emulation only; no GPU on Streamlit Cloud)
+                            a-gpu-kernel-engineer-rhmlfgqc9z8sgjtgfdpm9s
+**Live CPU demo:** <https://a-gpu-kernel-engineer-rhmlfgqc9z8sgjtgfdpm9s.streamlit.app/> (CPU emulation only; no GPU on Streamlit Cloud)
 **GPU runs:** Google Colab, Tesla T4: see [docs/COLAB_SETUP.md](docs/COLAB_SETUP.md)
 
 <!-- Uncomment after adding the images to docs/images/ (see "Screenshots" in the review notes)
