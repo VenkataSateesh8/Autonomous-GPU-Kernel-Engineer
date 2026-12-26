@@ -1,6 +1,6 @@
 # Autonomous GPU Kernel Engineer
 
-![tests](https://github.com/VenkataSateesh8/A-GPU-Kernel-Engineer/actions/workflows/tests.yml/badge.svg)
+![tests](https://github.com/VenkataSateesh8/Autonomous-GPU-Kernel-Engineer/actions/workflows/tests.yml/badge.svg)
 ![python](https://img.shields.io/badge/python-3.11%2B-blue)
 ![license](https://img.shields.io/badge/license-MIT-green)
 
@@ -44,7 +44,7 @@ The LLM is shown the current best code, its runtime and achieved GB/s or GFLOP/s
 
 ## Quick start (CPU, any OS)
 ```bash
-git clone https://github.com/VenkataSateesh8/A-GPU-Kernel-Engineer.git
+git clone https://github.com/VenkataSateesh8/Autonomous-GPU-Kernel-Engineer.git
 cd A-GPU-Kernel-Engineer
 python -m venv .venv
 # Windows PowerShell: .\.venv\Scripts\Activate.ps1      macOS/Linux: source .venv/bin/activate
