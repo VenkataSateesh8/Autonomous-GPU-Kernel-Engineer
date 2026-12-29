@@ -2,7 +2,6 @@
 
 ![tests](https://github.com/VenkataSateesh8/Autonomous-GPU-Kernel-Engineer/actions/workflows/tests.yml/badge.svg)
 ![python](https://img.shields.io/badge/python-3.11%2B-blue)
-![license](https://img.shields.io/badge/license-MIT-green)
 
 An AI agent that does a GPU kernel engineer's job: it **generates** kernels (with an LLM or an offline strategy library), **compiles and runs** them, **verifies correctness** against a PyTorch reference, **benchmarks** them, and **keeps only a kernel that is correct and at least 1% faster** than the current best. An interactive Streamlit dashboard shows every step.
 
@@ -82,6 +81,3 @@ requirements*.txt        light CPU / GPU extras / dev
 
 ## Security notes
 LLM-generated code is executed on the machine running the app, in a separate process with a timeout. This is not a security sandbox: run it only with an LLM provider and on a machine you trust, and do not expose a public deployment that holds your API key. Never commit keys (`.env` and `.streamlit/secrets.toml` are git-ignored).
-
-## License
-MIT: see [LICENSE](LICENSE).
